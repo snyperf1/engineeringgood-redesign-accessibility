@@ -187,8 +187,112 @@ function setYear() {
   if (node) node.textContent = String(new Date().getFullYear());
 }
 
+function hashString(value) {
+  let hash = 0;
+  for (let i = 0; i < value.length; i += 1) {
+    hash = (hash << 5) - hash + value.charCodeAt(i);
+    hash |= 0;
+  }
+  return Math.abs(hash);
+}
+
+function buildImageFallbackDataUri(seedValue, kind = 'photo') {
+  const seed = hashString(String(seedValue || 'eg-image'));
+  const width = kind === 'logo' ? 900 : 1200;
+  const height = kind === 'logo' ? 360 : 800;
+  const palettes =
+    kind === 'logo'
+      ? [
+          ['#eef6f4', '#dfecea', '#0a7b6b'],
+          ['#f3f4f8', '#e1e5f0', '#1f5bd8'],
+          ['#f7f1e8', '#ece1d1', '#c96c2f'],
+        ]
+      : [
+          ['#dbe7e8', '#c9dadd', '#0a7b6b'],
+          ['#dfe4ef', '#cad5ea', '#1f5bd8'],
+          ['#efe4d9', '#e5d3c2', '#c96c2f'],
+          ['#e2ece5', '#cfdfd4', '#2f7d5c'],
+        ];
+  const [bg1, bg2, accent] = palettes[seed % palettes.length];
+  const stripeOffset = 22 + (seed % 60);
+  const circleX = Math.round(width * (0.18 + ((seed % 37) / 100)));
+  const circleY = Math.round(height * (0.22 + ((seed % 23) / 100)));
+  const circleR = kind === 'logo' ? 90 : 150;
+  const ringX = Math.round(width * (0.78 - ((seed % 19) / 120)));
+  const ringY = Math.round(height * (0.66 + ((seed % 13) / 140)));
+  const ringR = kind === 'logo' ? 120 : 180;
+  const iconSize = kind === 'logo' ? 110 : 150;
+  const iconX = Math.round((width - iconSize) / 2);
+  const iconY = Math.round((height - iconSize) / 2);
+
+  const svg = `
+    <svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}">
+      <defs>
+        <linearGradient id="g" x1="0" x2="1" y1="0" y2="1">
+          <stop offset="0%" stop-color="${bg1}"/>
+          <stop offset="100%" stop-color="${bg2}"/>
+        </linearGradient>
+        <pattern id="p" width="56" height="56" patternUnits="userSpaceOnUse" patternTransform="translate(${stripeOffset} ${stripeOffset}) rotate(12)">
+          <rect width="56" height="56" fill="none"/>
+          <path d="M0 28H56" stroke="${accent}" stroke-opacity="0.07" stroke-width="6"/>
+        </pattern>
+      </defs>
+      <rect width="${width}" height="${height}" fill="url(#g)"/>
+      <rect width="${width}" height="${height}" fill="url(#p)"/>
+      <circle cx="${circleX}" cy="${circleY}" r="${circleR}" fill="${accent}" opacity="0.14"/>
+      <circle cx="${ringX}" cy="${ringY}" r="${ringR}" fill="none" stroke="${accent}" stroke-opacity="0.18" stroke-width="${kind === 'logo' ? 22 : 30}"/>
+      <rect x="${iconX}" y="${iconY}" width="${iconSize}" height="${iconSize}" rx="${kind === 'logo' ? 26 : 30}" fill="#ffffff" fill-opacity="0.72" stroke="${accent}" stroke-opacity="0.25" stroke-width="4"/>
+      <path d="M${Math.round(iconX + iconSize * 0.18)} ${Math.round(iconY + iconSize * 0.72)} L${Math.round(iconX + iconSize * 0.42)} ${Math.round(iconY + iconSize * 0.48)} L${Math.round(iconX + iconSize * 0.58)} ${Math.round(iconY + iconSize * 0.62)} L${Math.round(iconX + iconSize * 0.82)} ${Math.round(iconY + iconSize * 0.34)}" fill="none" stroke="${accent}" stroke-width="${kind === 'logo' ? 9 : 11}" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"/>
+      <circle cx="${Math.round(iconX + iconSize * 0.33)}" cy="${Math.round(iconY + iconSize * 0.33)}" r="${kind === 'logo' ? 11 : 14}" fill="${accent}" opacity="0.75"/>
+    </svg>
+  `.trim();
+
+  return `data:image/svg+xml;charset=UTF-8,${encodeURIComponent(svg)}`;
+}
+
+function applyFallbackImage(img) {
+  if (!img || img.dataset.egFallbackApplied === '1') return;
+  const src = img.getAttribute('src') || '';
+  if (!/engineeringgood\.org/.test(src)) return;
+
+  const isLogo = /logo/i.test(img.alt || '') || img.closest('.logo-tile') || img.closest('.footer-brand');
+  img.dataset.egFallbackApplied = '1';
+  img.dataset.originalSrc = src;
+  img.classList.add('eg-fallback-image');
+  if (isLogo) img.classList.add('eg-fallback-logo');
+
+  img.src = buildImageFallbackDataUri(src || img.alt || 'Engineering Good image', isLogo ? 'logo' : 'photo');
+}
+
+function initImageFallbacks() {
+  const images = Array.from(document.querySelectorAll('img'));
+  const sweep = () => {
+    images.forEach((img) => {
+      if (img.dataset.egFallbackApplied === '1') return;
+      const src = img.getAttribute('src') || '';
+      if (!/engineeringgood\.org/.test(src)) return;
+      if (img.complete && img.naturalWidth === 0) applyFallbackImage(img);
+    });
+  };
+
+  images.forEach((img) => {
+    const src = img.getAttribute('src') || '';
+    if (!/engineeringgood\.org/.test(src)) return;
+    img.addEventListener('error', () => applyFallbackImage(img), { once: true });
+    if (img.complete && img.naturalWidth === 0) {
+      applyFallbackImage(img);
+    }
+  });
+
+  // Some browsers delay error reporting; sweep repeatedly for a few seconds.
+  [250, 800, 1600, 2600, 4200, 6500].forEach((delay) => {
+    window.setTimeout(sweep, delay);
+  });
+}
+
 document.addEventListener('DOMContentLoaded', () => {
   document.body.classList.add('js');
+  initImageFallbacks();
   initA11yPanel();
   initMobileNav();
   initActiveNavFallback();
