@@ -1,0 +1,762 @@
+[
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/2023/03/Beneficiary-child.webp",
+    "file": "assets/eg-local/source-crawl/wp-content/uploads/2023/03/Beneficiary-child.webp",
+    "status": "downloaded",
+    "http_code": 200,
+    "source_page": "https://www.engineeringgood.org/digital-inclusion/",
+    "note": null
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/2023/03/DSC01177-min-scaled-e1684676360465-1024x555.webp",
+    "file": "assets/eg-local/source-crawl/wp-content/uploads/2023/03/DSC01177-min-scaled-e1684676360465-1024x555.webp",
+    "status": "downloaded",
+    "http_code": 200,
+    "source_page": "https://www.engineeringgood.org/",
+    "note": null
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/2023/03/DSC01177-min-scaled-e1684676360465.webp",
+    "file": "assets/eg-local/source-crawl/wp-content/uploads/2023/03/DSC01177-min-scaled-e1684676360465.webp",
+    "status": "downloaded",
+    "http_code": 200,
+    "source_page": "https://www.engineeringgood.org/assistive-technology/",
+    "note": null
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/2023/03/EG-Volunteer-guiding-new-volunteers-e1684676300217-1536x833.webp",
+    "file": "assets/eg-local/source-crawl/wp-content/uploads/2023/03/EG-Volunteer-guiding-new-volunteers-e1684676300217-1536x833.webp",
+    "status": "downloaded",
+    "http_code": 200,
+    "source_page": "https://www.engineeringgood.org/",
+    "note": null
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/2023/03/EG-Volunteer-guiding-new-volunteers-e1684676300217.webp",
+    "file": "assets/eg-local/source-crawl/wp-content/uploads/2023/03/EG-Volunteer-guiding-new-volunteers-e1684676300217.webp",
+    "status": "downloaded",
+    "http_code": 200,
+    "source_page": "https://www.engineeringgood.org/digital-inclusion/",
+    "note": null
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/2023/03/EG_logo-1-289x300.webp",
+    "file": "assets/eg-local/source-crawl/wp-content/uploads/2023/03/EG_logo-1-289x300.webp",
+    "status": "downloaded",
+    "http_code": 200,
+    "source_page": "https://www.engineeringgood.org/",
+    "note": null
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/2023/03/EG_logo-1.webp",
+    "file": "assets/eg-local/source-crawl/wp-content/uploads/2023/03/EG_logo-1.webp",
+    "status": "downloaded",
+    "http_code": 200,
+    "source_page": "https://www.engineeringgood.org/",
+    "note": null
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/2023/03/Home-digital-inclusion-1024x477-1.webp",
+    "file": "assets/eg-local/source-crawl/wp-content/uploads/2023/03/Home-digital-inclusion-1024x477-1.webp",
+    "status": "downloaded",
+    "http_code": 200,
+    "source_page": "https://www.engineeringgood.org/digital-inclusion/",
+    "note": null
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/2023/03/IMG_5018-min-scaled-e1684676252878.webp",
+    "file": "assets/eg-local/source-crawl/wp-content/uploads/2023/03/IMG_5018-min-scaled-e1684676252878.webp",
+    "status": "downloaded",
+    "http_code": 200,
+    "source_page": "https://www.engineeringgood.org/digital-inclusion/",
+    "note": null
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/2023/03/cropped-EG_logo-1-180x180.webp",
+    "file": "assets/eg-local/source-crawl/wp-content/uploads/2023/03/cropped-EG_logo-1-180x180.webp",
+    "status": "downloaded",
+    "http_code": 200,
+    "source_page": "https://www.engineeringgood.org/",
+    "note": null
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/2023/03/cropped-EG_logo-1-192x192.webp",
+    "file": "assets/eg-local/source-crawl/wp-content/uploads/2023/03/cropped-EG_logo-1-192x192.webp",
+    "status": "downloaded",
+    "http_code": 200,
+    "source_page": "https://www.engineeringgood.org/",
+    "note": null
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/2023/03/cropped-EG_logo-1-270x270.webp",
+    "file": "assets/eg-local/source-crawl/wp-content/uploads/2023/03/cropped-EG_logo-1-270x270.webp",
+    "status": "downloaded",
+    "http_code": 200,
+    "source_page": "https://www.engineeringgood.org/",
+    "note": null
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/2023/03/cropped-EG_logo-1-32x32.webp",
+    "file": "assets/eg-local/source-crawl/wp-content/uploads/2023/03/cropped-EG_logo-1-32x32.webp",
+    "status": "downloaded",
+    "http_code": 200,
+    "source_page": "https://www.engineeringgood.org/",
+    "note": null
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/2023/03/eg_logo_white.webp",
+    "file": "assets/eg-local/source-crawl/wp-content/uploads/2023/03/eg_logo_white.webp",
+    "status": "downloaded",
+    "http_code": 200,
+    "source_page": "https://www.engineeringgood.org/",
+    "note": null
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/2023/06/Artboard-53-copy-2.webp",
+    "file": "assets/eg-local/source-crawl/wp-content/uploads/2023/06/Artboard-53-copy-2.webp",
+    "status": "downloaded",
+    "http_code": 200,
+    "source_page": "https://www.engineeringgood.org/assistive-technology/",
+    "note": null
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/2023/06/Artboard-53-copy-4.webp",
+    "file": "assets/eg-local/source-crawl/wp-content/uploads/2023/06/Artboard-53-copy-4.webp",
+    "status": "downloaded",
+    "http_code": 200,
+    "source_page": "https://www.engineeringgood.org/digital-inclusion/",
+    "note": null
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/2023/06/Artboard-53-copy.webp",
+    "file": "assets/eg-local/source-crawl/wp-content/uploads/2023/06/Artboard-53-copy.webp",
+    "status": "downloaded",
+    "http_code": 200,
+    "source_page": "https://www.engineeringgood.org/digital-inclusion/",
+    "note": null
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/2023/06/DBS-Bank-min.png",
+    "file": "assets/eg-local/source-crawl/wp-content/uploads/2023/06/DBS-Bank-min.png",
+    "status": "downloaded",
+    "http_code": 200,
+    "source_page": "https://www.engineeringgood.org/",
+    "note": null
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/2023/06/T4G-2019-at-NLB_3-1-2-e1728368364491.webp",
+    "file": "assets/eg-local/source-crawl/wp-content/uploads/2023/06/T4G-2019-at-NLB_3-1-2-e1728368364491.webp",
+    "status": "downloaded",
+    "http_code": 200,
+    "source_page": "https://www.engineeringgood.org/",
+    "note": null
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/2023/06/T4G-2019-at-NLB_3-1.webp",
+    "file": "assets/eg-local/source-crawl/wp-content/uploads/2023/06/T4G-2019-at-NLB_3-1.webp",
+    "status": "downloaded",
+    "http_code": 200,
+    "source_page": "https://www.engineeringgood.org/assistive-technology/",
+    "note": null
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/2023/06/Volunteers-from-SADeaf-min-1024x683.webp",
+    "file": "assets/eg-local/source-crawl/wp-content/uploads/2023/06/Volunteers-from-SADeaf-min-1024x683.webp",
+    "status": "downloaded",
+    "http_code": 200,
+    "source_page": "https://www.engineeringgood.org/",
+    "note": null
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/2023/06/Volunteers-from-SADeaf-min.webp",
+    "file": "assets/eg-local/source-crawl/wp-content/uploads/2023/06/Volunteers-from-SADeaf-min.webp",
+    "status": "downloaded",
+    "http_code": 200,
+    "source_page": "https://www.engineeringgood.org/digital-inclusion/",
+    "note": null
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/2023/06/engineering-good-assistive-tech-bespoke-1-1536x833.webp",
+    "file": "assets/eg-local/source-crawl/wp-content/uploads/2023/06/engineering-good-assistive-tech-bespoke-1-1536x833.webp",
+    "status": "downloaded",
+    "http_code": 200,
+    "source_page": "https://www.engineeringgood.org/",
+    "note": null
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/2023/06/engineering-good-assistive-tech-bespoke-1024x683.webp",
+    "file": "assets/eg-local/source-crawl/wp-content/uploads/2023/06/engineering-good-assistive-tech-bespoke-1024x683.webp",
+    "status": "downloaded",
+    "http_code": 200,
+    "source_page": "https://www.engineeringgood.org/assistive-technology/",
+    "note": null
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/2023/06/laptop-fixers-computers-volunteers-engineering-good-1024x575.webp",
+    "file": "assets/eg-local/source-crawl/wp-content/uploads/2023/06/laptop-fixers-computers-volunteers-engineering-good-1024x575.webp",
+    "status": "downloaded",
+    "http_code": 200,
+    "source_page": "https://www.engineeringgood.org/",
+    "note": null
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/2023/06/laptop-fixers-computers-volunteers-engineering-good-1536x863.webp",
+    "file": "assets/eg-local/source-crawl/wp-content/uploads/2023/06/laptop-fixers-computers-volunteers-engineering-good-1536x863.webp",
+    "status": "downloaded",
+    "http_code": 200,
+    "source_page": "https://www.engineeringgood.org/",
+    "note": null
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/2023/06/laptop-fixers-computers-volunteers-engineering-good-300x169.webp",
+    "file": "assets/eg-local/source-crawl/wp-content/uploads/2023/06/laptop-fixers-computers-volunteers-engineering-good-300x169.webp",
+    "status": "downloaded",
+    "http_code": 200,
+    "source_page": "https://www.engineeringgood.org/",
+    "note": null
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/2023/06/laptop-fixers-computers-volunteers-engineering-good-768x431.webp",
+    "file": "assets/eg-local/source-crawl/wp-content/uploads/2023/06/laptop-fixers-computers-volunteers-engineering-good-768x431.webp",
+    "status": "downloaded",
+    "http_code": 200,
+    "source_page": "https://www.engineeringgood.org/",
+    "note": null
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/2023/06/laptop-fixers-computers-volunteers-engineering-good-scaled.webp",
+    "file": "assets/eg-local/source-crawl/wp-content/uploads/2023/06/laptop-fixers-computers-volunteers-engineering-good-scaled.webp",
+    "status": "downloaded",
+    "http_code": 200,
+    "source_page": "https://www.engineeringgood.org/",
+    "note": null
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/2023/06/laptops_covid_distributed_record-1-scaled.webp",
+    "file": "assets/eg-local/source-crawl/wp-content/uploads/2023/06/laptops_covid_distributed_record-1-scaled.webp",
+    "status": "downloaded",
+    "http_code": 200,
+    "source_page": "https://www.engineeringgood.org/digital-inclusion/",
+    "note": null
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/2023/06/laptops_covid_distributed_record-scaled.webp",
+    "file": "assets/eg-local/source-crawl/wp-content/uploads/2023/06/laptops_covid_distributed_record-scaled.webp",
+    "status": "downloaded",
+    "http_code": 200,
+    "source_page": "https://www.engineeringgood.org/digital-inclusion/",
+    "note": null
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/2023/06/thank-you-engineering-good_2.webp",
+    "file": "assets/eg-local/source-crawl/wp-content/uploads/2023/06/thank-you-engineering-good_2.webp",
+    "status": "downloaded",
+    "http_code": 200,
+    "source_page": "https://www.engineeringgood.org/digital-inclusion/",
+    "note": null
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/2023/06/thank-you-engineering-good_3.webp",
+    "file": "assets/eg-local/source-crawl/wp-content/uploads/2023/06/thank-you-engineering-good_3.webp",
+    "status": "downloaded",
+    "http_code": 200,
+    "source_page": "https://www.engineeringgood.org/digital-inclusion/",
+    "note": null
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/2023/08/engineering_good_newsletter_june1-1024x684.webp",
+    "file": "assets/eg-local/source-crawl/wp-content/uploads/2023/08/engineering_good_newsletter_june1-1024x684.webp",
+    "status": "downloaded",
+    "http_code": 200,
+    "source_page": "https://www.engineeringgood.org/",
+    "note": null
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/2023/08/engineering_good_newsletter_june1-1536x1025.webp",
+    "file": "assets/eg-local/source-crawl/wp-content/uploads/2023/08/engineering_good_newsletter_june1-1536x1025.webp",
+    "status": "downloaded",
+    "http_code": 200,
+    "source_page": "https://www.engineeringgood.org/",
+    "note": null
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/2023/08/engineering_good_newsletter_june1-300x200.webp",
+    "file": "assets/eg-local/source-crawl/wp-content/uploads/2023/08/engineering_good_newsletter_june1-300x200.webp",
+    "status": "downloaded",
+    "http_code": 200,
+    "source_page": "https://www.engineeringgood.org/",
+    "note": null
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/2023/08/engineering_good_newsletter_june1-768x513.webp",
+    "file": "assets/eg-local/source-crawl/wp-content/uploads/2023/08/engineering_good_newsletter_june1-768x513.webp",
+    "status": "downloaded",
+    "http_code": 200,
+    "source_page": "https://www.engineeringgood.org/",
+    "note": null
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/2023/08/engineering_good_newsletter_june1.webp",
+    "file": "assets/eg-local/source-crawl/wp-content/uploads/2023/08/engineering_good_newsletter_june1.webp",
+    "status": "downloaded",
+    "http_code": 200,
+    "source_page": "https://www.engineeringgood.org/",
+    "note": null
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/2024/06/EG_newsletter_july9-1024x569.webp",
+    "file": "assets/eg-local/source-crawl/wp-content/uploads/2024/06/EG_newsletter_july9-1024x569.webp",
+    "status": "downloaded",
+    "http_code": 200,
+    "source_page": "https://www.engineeringgood.org/category/stories/",
+    "note": null
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/2024/06/EG_newsletter_july9-1536x853.webp",
+    "file": "assets/eg-local/source-crawl/wp-content/uploads/2024/06/EG_newsletter_july9-1536x853.webp",
+    "status": "downloaded",
+    "http_code": 200,
+    "source_page": "https://www.engineeringgood.org/category/stories/",
+    "note": null
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/2024/06/EG_newsletter_july9-300x167.webp",
+    "file": "assets/eg-local/source-crawl/wp-content/uploads/2024/06/EG_newsletter_july9-300x167.webp",
+    "status": "downloaded",
+    "http_code": 200,
+    "source_page": "https://www.engineeringgood.org/category/stories/",
+    "note": null
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/2024/06/EG_newsletter_july9-768x427.webp",
+    "file": "assets/eg-local/source-crawl/wp-content/uploads/2024/06/EG_newsletter_july9-768x427.webp",
+    "status": "downloaded",
+    "http_code": 200,
+    "source_page": "https://www.engineeringgood.org/category/stories/",
+    "note": null
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/2024/06/EG_newsletter_july9.webp",
+    "file": "assets/eg-local/source-crawl/wp-content/uploads/2024/06/EG_newsletter_july9.webp",
+    "status": "downloaded",
+    "http_code": 200,
+    "source_page": "https://www.engineeringgood.org/category/stories/",
+    "note": null
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/2024/09/girl-on-wheelchair-300x243.webp",
+    "file": "assets/eg-local/source-crawl/wp-content/uploads/2024/09/girl-on-wheelchair-300x243.webp",
+    "status": "downloaded",
+    "http_code": 200,
+    "source_page": "https://www.engineeringgood.org/",
+    "note": null
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/2024/09/girl-on-wheelchair-768x621.webp",
+    "file": "assets/eg-local/source-crawl/wp-content/uploads/2024/09/girl-on-wheelchair-768x621.webp",
+    "status": "downloaded",
+    "http_code": 200,
+    "source_page": "https://www.engineeringgood.org/",
+    "note": null
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/2024/09/girl-on-wheelchair.webp",
+    "file": "assets/eg-local/source-crawl/wp-content/uploads/2024/09/girl-on-wheelchair.webp",
+    "status": "downloaded",
+    "http_code": 200,
+    "source_page": "https://www.engineeringgood.org/",
+    "note": null
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/2024/10/20201016_Presidenta\u0080\u0099s-Philanthropy-Award-1130x1536.webp",
+    "file": null,
+    "status": "failed",
+    "http_code": null,
+    "source_page": "https://www.engineeringgood.org/",
+    "note": "'ascii' codec can't encode characters in position 51-52: ordinal not in range(128)"
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/2024/10/20201016_Presidenta\u0080\u0099s-Philanthropy-Award-221x300.webp",
+    "file": null,
+    "status": "failed",
+    "http_code": null,
+    "source_page": "https://www.engineeringgood.org/",
+    "note": "'ascii' codec can't encode characters in position 51-52: ordinal not in range(128)"
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/2024/10/20201016_Presidenta\u0080\u0099s-Philanthropy-Award-753x1024.webp",
+    "file": null,
+    "status": "failed",
+    "http_code": null,
+    "source_page": "https://www.engineeringgood.org/",
+    "note": "'ascii' codec can't encode characters in position 51-52: ordinal not in range(128)"
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/2024/10/20201016_Presidenta\u0080\u0099s-Philanthropy-Award-768x1044.webp",
+    "file": null,
+    "status": "failed",
+    "http_code": null,
+    "source_page": "https://www.engineeringgood.org/",
+    "note": "'ascii' codec can't encode characters in position 51-52: ordinal not in range(128)"
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/2024/10/20201016_Presidenta\u0080\u0099s-Philanthropy-Award.webp",
+    "file": null,
+    "status": "failed",
+    "http_code": null,
+    "source_page": "https://www.engineeringgood.org/",
+    "note": "'ascii' codec can't encode characters in position 51-52: ordinal not in range(128)"
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/2024/10/AMD-Foundation.webp",
+    "file": "assets/eg-local/source-crawl/wp-content/uploads/2024/10/AMD-Foundation.webp",
+    "status": "downloaded",
+    "http_code": 200,
+    "source_page": "https://www.engineeringgood.org/",
+    "note": null
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/2024/10/DBS-Bank.webp",
+    "file": "assets/eg-local/source-crawl/wp-content/uploads/2024/10/DBS-Bank.webp",
+    "status": "downloaded",
+    "http_code": 200,
+    "source_page": "https://www.engineeringgood.org/assistive-technology/",
+    "note": null
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/2024/10/Infocomm_Media_Development_Authority_logo.webp",
+    "file": "assets/eg-local/source-crawl/wp-content/uploads/2024/10/Infocomm_Media_Development_Authority_logo.webp",
+    "status": "downloaded",
+    "http_code": 200,
+    "source_page": "https://www.engineeringgood.org/",
+    "note": null
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/2024/10/Pandian-with-no-spill-car-holder-225x300.webp",
+    "file": "assets/eg-local/source-crawl/wp-content/uploads/2024/10/Pandian-with-no-spill-car-holder-225x300.webp",
+    "status": "downloaded",
+    "http_code": 200,
+    "source_page": "https://www.engineeringgood.org/",
+    "note": null
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/2024/10/Pandian-with-no-spill-car-holder.webp",
+    "file": "assets/eg-local/source-crawl/wp-content/uploads/2024/10/Pandian-with-no-spill-car-holder.webp",
+    "status": "downloaded",
+    "http_code": 200,
+    "source_page": "https://www.engineeringgood.org/",
+    "note": null
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/2024/10/Paypal_2014_logo.webp",
+    "file": "assets/eg-local/source-crawl/wp-content/uploads/2024/10/Paypal_2014_logo.webp",
+    "status": "downloaded",
+    "http_code": 200,
+    "source_page": "https://www.engineeringgood.org/",
+    "note": null
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/2024/10/SC-Capital-1.png",
+    "file": "assets/eg-local/source-crawl/wp-content/uploads/2024/10/SC-Capital-1.png",
+    "status": "downloaded",
+    "http_code": 200,
+    "source_page": "https://www.engineeringgood.org/assistive-technology/",
+    "note": null
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/2024/10/SC-Capital.png",
+    "file": "assets/eg-local/source-crawl/wp-content/uploads/2024/10/SC-Capital.png",
+    "status": "downloaded",
+    "http_code": 200,
+    "source_page": "https://www.engineeringgood.org/",
+    "note": null
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/2024/10/Singtel_logo.webp",
+    "file": "assets/eg-local/source-crawl/wp-content/uploads/2024/10/Singtel_logo.webp",
+    "status": "downloaded",
+    "http_code": 200,
+    "source_page": "https://www.engineeringgood.org/",
+    "note": null
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/2024/10/UPS-Foundation-1.webp",
+    "file": "assets/eg-local/source-crawl/wp-content/uploads/2024/10/UPS-Foundation-1.webp",
+    "status": "downloaded",
+    "http_code": 200,
+    "source_page": "https://www.engineeringgood.org/",
+    "note": null
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/2024/10/tote-board-logo.webp",
+    "file": "assets/eg-local/source-crawl/wp-content/uploads/2024/10/tote-board-logo.webp",
+    "status": "downloaded",
+    "http_code": 200,
+    "source_page": "https://www.engineeringgood.org/",
+    "note": null
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/2024/11/nail-trimmer-use-demo-135x300.webp",
+    "file": "assets/eg-local/source-crawl/wp-content/uploads/2024/11/nail-trimmer-use-demo-135x300.webp",
+    "status": "downloaded",
+    "http_code": 200,
+    "source_page": "https://www.engineeringgood.org/",
+    "note": null
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/2024/11/nail-trimmer-use-demo-461x1024.webp",
+    "file": "assets/eg-local/source-crawl/wp-content/uploads/2024/11/nail-trimmer-use-demo-461x1024.webp",
+    "status": "downloaded",
+    "http_code": 200,
+    "source_page": "https://www.engineeringgood.org/",
+    "note": null
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/2024/11/nail-trimmer-use-demo-692x1536.webp",
+    "file": "assets/eg-local/source-crawl/wp-content/uploads/2024/11/nail-trimmer-use-demo-692x1536.webp",
+    "status": "downloaded",
+    "http_code": 200,
+    "source_page": "https://www.engineeringgood.org/",
+    "note": null
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/2024/11/nail-trimmer-use-demo-768x1706.webp",
+    "file": "assets/eg-local/source-crawl/wp-content/uploads/2024/11/nail-trimmer-use-demo-768x1706.webp",
+    "status": "downloaded",
+    "http_code": 200,
+    "source_page": "https://www.engineeringgood.org/",
+    "note": null
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/2024/11/nail-trimmer-use-demo.webp",
+    "file": "assets/eg-local/source-crawl/wp-content/uploads/2024/11/nail-trimmer-use-demo.webp",
+    "status": "downloaded",
+    "http_code": 200,
+    "source_page": "https://www.engineeringgood.org/",
+    "note": null
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/2024/12/Laptop-refurbishment-and-repair-1536x922.webp",
+    "file": "assets/eg-local/source-crawl/wp-content/uploads/2024/12/Laptop-refurbishment-and-repair-1536x922.webp",
+    "status": "downloaded",
+    "http_code": 200,
+    "source_page": "https://www.engineeringgood.org/",
+    "note": null
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/2024/12/Maybank.webp",
+    "file": "assets/eg-local/source-crawl/wp-content/uploads/2024/12/Maybank.webp",
+    "status": "downloaded",
+    "http_code": 200,
+    "source_page": "https://www.engineeringgood.org/",
+    "note": null
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/2024/12/T4G-Accelerator-Workshop-2024-1536x946.webp",
+    "file": "assets/eg-local/source-crawl/wp-content/uploads/2024/12/T4G-Accelerator-Workshop-2024-1536x946.webp",
+    "status": "downloaded",
+    "http_code": 200,
+    "source_page": "https://www.engineeringgood.org/",
+    "note": null
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/2024/12/TCTF_logo.webp",
+    "file": "assets/eg-local/source-crawl/wp-content/uploads/2024/12/TCTF_logo.webp",
+    "status": "downloaded",
+    "http_code": 200,
+    "source_page": "https://www.engineeringgood.org/",
+    "note": null
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/2025/04/EG-Smitha-NHCS-Computer-Classes-1024x635.webp",
+    "file": "assets/eg-local/source-crawl/wp-content/uploads/2025/04/EG-Smitha-NHCS-Computer-Classes-1024x635.webp",
+    "status": "downloaded",
+    "http_code": 200,
+    "source_page": "https://www.engineeringgood.org/",
+    "note": null
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/2025/04/EG-Smitha-NHCS-Computer-Classes-300x186.webp",
+    "file": "assets/eg-local/source-crawl/wp-content/uploads/2025/04/EG-Smitha-NHCS-Computer-Classes-300x186.webp",
+    "status": "downloaded",
+    "http_code": 200,
+    "source_page": "https://www.engineeringgood.org/",
+    "note": null
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/2025/04/EG-Smitha-NHCS-Computer-Classes-768x476.webp",
+    "file": "assets/eg-local/source-crawl/wp-content/uploads/2025/04/EG-Smitha-NHCS-Computer-Classes-768x476.webp",
+    "status": "downloaded",
+    "http_code": 200,
+    "source_page": "https://www.engineeringgood.org/",
+    "note": null
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/2025/04/EG-Smitha-NHCS-Computer-Classes.webp",
+    "file": "assets/eg-local/source-crawl/wp-content/uploads/2025/04/EG-Smitha-NHCS-Computer-Classes.webp",
+    "status": "downloaded",
+    "http_code": 200,
+    "source_page": "https://www.engineeringgood.org/",
+    "note": null
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/2025/06/10000-laptops-refurbished-240x300.webp",
+    "file": "assets/eg-local/source-crawl/wp-content/uploads/2025/06/10000-laptops-refurbished-240x300.webp",
+    "status": "downloaded",
+    "http_code": 200,
+    "source_page": "https://www.engineeringgood.org/",
+    "note": null
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/2025/06/10000-laptops-refurbished-768x960.webp",
+    "file": "assets/eg-local/source-crawl/wp-content/uploads/2025/06/10000-laptops-refurbished-768x960.webp",
+    "status": "downloaded",
+    "http_code": 200,
+    "source_page": "https://www.engineeringgood.org/",
+    "note": null
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/2025/06/10000-laptops-refurbished-819x1024.webp",
+    "file": "assets/eg-local/source-crawl/wp-content/uploads/2025/06/10000-laptops-refurbished-819x1024.webp",
+    "status": "downloaded",
+    "http_code": 200,
+    "source_page": "https://www.engineeringgood.org/",
+    "note": null
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/2025/06/10000-laptops-refurbished.webp",
+    "file": "assets/eg-local/source-crawl/wp-content/uploads/2025/06/10000-laptops-refurbished.webp",
+    "status": "downloaded",
+    "http_code": 200,
+    "source_page": "https://www.engineeringgood.org/",
+    "note": null
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/2025/09/EG-staff-and-volunteers-2025-1024x554.webp",
+    "file": "assets/eg-local/source-crawl/wp-content/uploads/2025/09/EG-staff-and-volunteers-2025-1024x554.webp",
+    "status": "downloaded",
+    "http_code": 200,
+    "source_page": "https://www.engineeringgood.org/",
+    "note": null
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/2025/09/EG-staff-and-volunteers-2025-1536x832.webp",
+    "file": "assets/eg-local/source-crawl/wp-content/uploads/2025/09/EG-staff-and-volunteers-2025-1536x832.webp",
+    "status": "downloaded",
+    "http_code": 200,
+    "source_page": "https://www.engineeringgood.org/",
+    "note": null
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/2025/09/EG-staff-and-volunteers-2025-300x162.webp",
+    "file": "assets/eg-local/source-crawl/wp-content/uploads/2025/09/EG-staff-and-volunteers-2025-300x162.webp",
+    "status": "downloaded",
+    "http_code": 200,
+    "source_page": "https://www.engineeringgood.org/",
+    "note": null
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/2025/09/EG-staff-and-volunteers-2025-768x416.webp",
+    "file": "assets/eg-local/source-crawl/wp-content/uploads/2025/09/EG-staff-and-volunteers-2025-768x416.webp",
+    "status": "downloaded",
+    "http_code": 200,
+    "source_page": "https://www.engineeringgood.org/",
+    "note": null
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/2025/09/EG-staff-and-volunteers-2025-scaled.webp",
+    "file": "assets/eg-local/source-crawl/wp-content/uploads/2025/09/EG-staff-and-volunteers-2025-scaled.webp",
+    "status": "downloaded",
+    "http_code": 200,
+    "source_page": "https://www.engineeringgood.org/",
+    "note": null
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/2025/09/GTIA.webp",
+    "file": "assets/eg-local/source-crawl/wp-content/uploads/2025/09/GTIA.webp",
+    "status": "downloaded",
+    "http_code": 200,
+    "source_page": "https://www.engineeringgood.org/",
+    "note": null
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/2025/10/1000045781-1-300x200.webp",
+    "file": "assets/eg-local/source-crawl/wp-content/uploads/2025/10/1000045781-1-300x200.webp",
+    "status": "downloaded",
+    "http_code": 200,
+    "source_page": "https://www.engineeringgood.org/",
+    "note": null
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/2025/10/1000045781-1-768x512.webp",
+    "file": "assets/eg-local/source-crawl/wp-content/uploads/2025/10/1000045781-1-768x512.webp",
+    "status": "downloaded",
+    "http_code": 200,
+    "source_page": "https://www.engineeringgood.org/",
+    "note": null
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/2025/10/1000045781-1.webp",
+    "file": "assets/eg-local/source-crawl/wp-content/uploads/2025/10/1000045781-1.webp",
+    "status": "downloaded",
+    "http_code": 200,
+    "source_page": "https://www.engineeringgood.org/",
+    "note": null
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/elementor/css/post-105.css?ver=1771362041",
+    "file": "assets/eg-local/source-crawl/wp-content/uploads/elementor/css/post-105.css",
+    "status": "downloaded",
+    "http_code": 200,
+    "source_page": "https://www.engineeringgood.org/",
+    "note": null
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/elementor/css/post-68.css?ver=1771362040",
+    "file": "assets/eg-local/source-crawl/wp-content/uploads/elementor/css/post-68.css",
+    "status": "downloaded",
+    "http_code": 200,
+    "source_page": "https://www.engineeringgood.org/",
+    "note": null
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/elementor/css/post-739.css?ver=1771364073",
+    "file": "assets/eg-local/source-crawl/wp-content/uploads/elementor/css/post-739.css",
+    "status": "downloaded",
+    "http_code": 200,
+    "source_page": "https://www.engineeringgood.org/assistive-technology/",
+    "note": null
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/elementor/css/post-81.css?ver=1771362041",
+    "file": "assets/eg-local/source-crawl/wp-content/uploads/elementor/css/post-81.css",
+    "status": "downloaded",
+    "http_code": 200,
+    "source_page": "https://www.engineeringgood.org/",
+    "note": null
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/elementor/css/post-85.css?ver=1771362041",
+    "file": "assets/eg-local/source-crawl/wp-content/uploads/elementor/css/post-85.css",
+    "status": "downloaded",
+    "http_code": 200,
+    "source_page": "https://www.engineeringgood.org/",
+    "note": null
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/elementor/css/post-880.css?ver=1771364074",
+    "file": "assets/eg-local/source-crawl/wp-content/uploads/elementor/css/post-880.css",
+    "status": "downloaded",
+    "http_code": 200,
+    "source_page": "https://www.engineeringgood.org/digital-inclusion/",
+    "note": null
+  },
+  {
+    "url": "https://www.engineeringgood.org/wp-content/uploads/elementor/css/post-97.css?ver=1771382308",
+    "file": "assets/eg-local/source-crawl/wp-content/uploads/elementor/css/post-97.css",
+    "status": "downloaded",
+    "http_code": 200,
+    "source_page": "https://www.engineeringgood.org/contact/",
+    "note": null
+  }
+]
